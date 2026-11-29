@@ -1,0 +1,42 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python-generated files and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local datasets and private input images
+data/
+datasets/
+input_images/
+uploads/
+/*.jpg
+/*.jpeg
+/*.png
+/*.bmp
+/*.tif
+/*.tiff
+
+# Logs and operating-system files
+*.log
+.DS_Store
+Thumbs.db

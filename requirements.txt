@@ -1,0 +1,9 @@
+scikit-learn
+numpy
+matplotlib
+liac-arff
+opencv-python
+num2words
+joblib
+streamlit
+streamlit-drawable-canvas
