@@ -2,7 +2,7 @@ scikit-learn
 numpy
 matplotlib
 liac-arff
-opencv-python
+opencv-python-headless
 num2words
 joblib
 streamlit
